@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mew-media-player"
+version = "0.1.0"
+description = "Mew Media Player by Mewlith: a customisable media player that plays your files, folders and streams."
+readme = "README.md"
+license = { text = "AGPL-3.0-only" }
+requires-python = ">=3.11"
+dependencies = ["PySide6>=6.6"]
+
+[project.scripts]
+mew-media-player = "mew_media_player.__main__:main"
+
+[tool.setuptools]
+packages = ["mew_media_player"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

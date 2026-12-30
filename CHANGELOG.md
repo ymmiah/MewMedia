@@ -1,0 +1,17 @@
+# Changelog
+
+## 0.1.0 — unreleased
+
+First working version.
+
+- Playback of files, folders and network streams behind an engine
+  interface (Qt Multimedia FFmpeg backend)
+- Playlist, seek, volume, speed, fullscreen, picture in picture
+- Continue watching with resume positions
+- Audio/subtitle track menus, automatic sidecar `.srt` subtitles
+- Chapters display when the media provides them
+- ffmpeg tools: snapshot, convert, record clip
+- Player packs: Cinema, Minimal, Pro Studio, Large and Simple
+- Themes Midnight, Cloud and Violet, accent colour, subtitle size,
+  control size — all in one central settings module
+- Automated tests with a generated test video
