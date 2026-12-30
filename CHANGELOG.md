@@ -4,6 +4,10 @@
 
 First working version.
 
+- Cinema interface redesign to the approved design: thumbnail
+  library, overlay title/chips/subtitles, floating glass controls,
+  rounded tracks/tools cards
+
 - Playback of files, folders and network streams behind an engine
   interface (Qt Multimedia FFmpeg backend)
 - Playlist, seek, volume, speed, fullscreen, picture in picture
