@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "media",
+  "name": "Mew Media Player",
+  "version": "0.1.0",
+  "centre_version_needed": ">=0.1.0,<1.0.0",
+  "entry_point": "mew-media-player",
+  "health_check": ["python", "-m", "mew_media_player.manifest", "--health-check"],
+  "channels": ["preview", "stable"],
+  "systems": ["mewos", "windows", "macos", "linux"],
+  "licence": "AGPL-3.0-only",
+  "repo": "https://github.com/ymmiah/MewMedia"
+}

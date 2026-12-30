@@ -26,6 +26,15 @@ in one central place.
 - Centralised settings: pack, theme and every choice live in one
   settings module, so updates touch that section only
 
+## Mewlith module manifest
+
+`module.json` is the central manifest shape shared by every
+Mewlith module. It declares the module id, version, Mewlith
+Centre version needed, entry point, health-check command,
+channels, systems, licence and source repository. The signed
+registry prototype reads it so MewOS, Windows, macOS and Linux
+can offer the same module version at the same time.
+
 ## Install and run
 
 Requires Python 3.11 or newer. The snapshot, convert and clip
