@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "media",
   "name": "Mew Media Player",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "centre_version_needed": ">=0.1.0,<1.0.0",
   "entry_point": "mew-media-player",
   "health_check": ["python", "-m", "mew_media_player.manifest", "--health-check"],

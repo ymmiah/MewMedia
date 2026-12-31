@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mew-media-player"
-version = "0.1.0"
+version = "0.1.1"
 description = "Mew Media Player by Mewlith: a customisable media player that plays your files, folders and streams."
 readme = "README.md"
 license = { text = "AGPL-3.0-only" }

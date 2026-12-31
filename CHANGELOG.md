@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 — Preview
+
+- Module update proof release for MewOS: same features as 0.1.0, published to Preview so the update-alone and rollback path can be proven in the VM. No new feature claim.
+
 ## 0.1.0 — unreleased
 
 First working version.

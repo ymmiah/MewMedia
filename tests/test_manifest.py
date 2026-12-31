@@ -14,7 +14,7 @@ def test_real_manifest_is_valid_and_matches_package():
     manifest = load_manifest(ROOT / "module.json")
     assert manifest["id"] == "media"
     assert manifest["name"] == "Mew Media Player"
-    assert manifest["version"] == __version__ == "0.1.0"
+    assert manifest["version"] == __version__ == "0.1.1"
     assert manifest["licence"] == "AGPL-3.0-only"
     assert manifest["repo"] == "https://github.com/ymmiah/MewMedia"
     assert manifest["systems"] == ["mewos", "windows", "macos", "linux"]
@@ -24,8 +24,8 @@ def test_health_check_reports_exact_counts():
     result = health_check(ROOT / "module.json")
     assert result == {
         "module": "media",
-        "version": "0.1.0",
-        "package_version": "0.1.0",
+        "version": "0.1.1",
+        "package_version": "0.1.1",
         "checks": {"manifest_valid": True, "version_matches_package": True},
         "passed": 2,
         "failed": 0,
